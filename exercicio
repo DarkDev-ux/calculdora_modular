@@ -1,0 +1,62 @@
+#include <stdio.h>
+
+float soma (float a, float b){
+    return a + b;
+}
+
+float subtrai(float a, float b){
+    return a - b;
+}
+
+float multiplica(float a, float b){
+    return a * b;
+}
+
+float divisao(float a, float b){
+    if (b == 0){
+        printf("Erro divisão por zero!\n");
+        return 0;
+    }
+    return a / b;
+}
+
+int main(){
+   float numero1, numero2, resultado;
+   int opcao;
+   
+   printf("=== Calculadora Opções ===\n");
+   printf("1 - Soma\n");
+   printf("2 - Subtação\n");
+   printf("3 - Multiplicação");
+   printf("4 - Divisão");
+   printf("Escolha a Operação: ");
+   scanf("%d", &opcao);
+   
+   printf("Escolha o primeiro numero: ");
+   scanf("%f", &numero1);
+   printf("Escolha o segundo numero: ");
+   scanf("%f", &numero2);
+   
+   switch (opcao){
+        case 1:
+        resultado = soma(numero1, numero2);
+       printf("resultado da soma: %2f\n", resultado);
+       break;
+        case 2:
+          resultado = subtrai(numero1, numero2);
+       printf("resultado da soma: %2f\n", resultado);
+       break;
+        case 3:
+        resultado = multiplica(numero1, numero2);
+       printf("resultado da soma: %2f\n", resultado);
+       break;
+       
+       case 4:
+       resultado = divisao(numero1, numero2);
+       printf("resultado da soma: %2f\n", resultado);
+       break;
+       default:
+       printf("Opcao Invalida\n");
+       break;
+   }
+    return 0;
